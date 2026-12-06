@@ -13,7 +13,7 @@ import { createRomanticArtDataURI } from '../lib/romanticArt.js';
 
 export const INITIAL_UNIVERSE_CONFIG = {
   coupleNames: 'Alexandra & Yo',
-  mainTitle: 'OUR UNIVERSE',
+mainTitle: 'NUESTRO UNIVERSO',
   welcomeSubtitle: 'He creado un cosmos infinito de galaxias para nosotros',
   mainQuote: '«En un universo infinito, mi lugar favorito siempre será contigo».',
   recipientName: 'ALEXANDRA',
